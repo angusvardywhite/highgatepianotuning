@@ -17,3 +17,5 @@
 .testimonial figcaption{margin:0;font:500 .75rem var(--mono);letter-spacing:.12em}
 .testimonial figcaption{margin-top:auto;padding-top:.25rem}
 @media(max-width:900px){.testimonials-grid{grid-template-columns:1fr}}
+
+.hero-foot{justify-content:flex-end}
