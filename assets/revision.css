@@ -20,3 +20,8 @@
 @media(max-width:900px){.testimonials-grid{grid-template-columns:1fr}}
 
 .hero-foot{justify-content:flex-end}
+
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}
+.hero-actions .button{gap:.75rem;border:1px solid var(--ink)}
+.hero-actions .button-outline{color:var(--ink)}
+.hero-actions .button-outline:hover,.hero-actions .button-outline:focus-visible{background:var(--warm)}
